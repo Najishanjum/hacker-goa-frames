@@ -100,7 +100,7 @@ A fusion of:
 - Premium spacing (like Apple / luxury sites)
 
 --------------------------------------------------
-
+                v
 🧩 PAGE LAYOUT:
 
 LEFT SIDE:
