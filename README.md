@@ -148,7 +148,7 @@ Card should include:
 - Bottom:
 
    #FramedInGoa
-
+         g  
 Card style:
 
 - Dark green base
